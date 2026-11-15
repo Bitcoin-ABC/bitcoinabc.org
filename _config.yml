@@ -173,7 +173,7 @@ strapi:
   collections:
     posts:
       type: posts
-      populate: "index.html"
+      single_request: true
       parameters:
         sort: publishedAt:desc
         pagination[pageSize]: 5
